@@ -223,4 +223,84 @@
 
     rafId = requestAnimationFrame(tick);
   }
+
+  /* ---------- Creator talent category filters ---------- */
+  var talent = document.querySelector(".plat-talent");
+  if (talent) {
+    var catButtons = talent.querySelectorAll(".plat-talent-cats button");
+    var cards = talent.querySelectorAll(".plat-creator-card");
+    var track = talent.querySelector(".plat-talent-track");
+    var wrap = talent.querySelector(".plat-talent-track-wrap");
+    var catLabels = {
+      health: "Health & Wellness",
+      beauty: "Cosmetics & Beauty",
+      fashion: "Apparel & Fashion",
+      apps: "Apps & Digital Services",
+      food: "Food & Beverage",
+      pets: "Pets",
+      family: "Children & Family",
+      tech: "Technology & Gadgets",
+      home: "Home & Lifestyle",
+    };
+
+    function centerCard(card) {
+      if (!wrap || !card || !track) return;
+      // When the row fits, justify-content:center already centers it.
+      if (track.scrollWidth <= wrap.clientWidth + 2) {
+        wrap.scrollLeft = 0;
+        return;
+      }
+      var left =
+        card.offsetLeft + card.offsetWidth / 2 - wrap.clientWidth / 2;
+      wrap.scrollTo({
+        left: Math.max(0, left),
+        behavior: "smooth",
+      });
+    }
+
+    function setCategory(cat) {
+      var visible = [];
+      var label = catLabels[cat] || "";
+      catButtons.forEach(function (btn) {
+        var on = btn.getAttribute("data-cat") === cat;
+        btn.classList.toggle("is-active", on);
+        btn.setAttribute("aria-selected", on ? "true" : "false");
+      });
+      cards.forEach(function (card) {
+        var cats = (card.getAttribute("data-cats") || "").split(/\s+/);
+        var match = !cat || cats.indexOf(cat) !== -1;
+        card.classList.toggle("is-dim", !match);
+        card.classList.remove("is-featured");
+        if (match) {
+          visible.push(card);
+          if (label) {
+            var tag = card.querySelector(".plat-creator-tag");
+            if (tag) tag.textContent = label;
+          }
+        }
+      });
+      var mid = Math.floor((visible.length - 1) / 2);
+      var featured = visible[mid] || visible[0];
+      if (featured) {
+        featured.classList.add("is-featured");
+        requestAnimationFrame(function () {
+          requestAnimationFrame(function () {
+            centerCard(featured);
+          });
+        });
+      }
+    }
+
+    catButtons.forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        setCategory(btn.getAttribute("data-cat"));
+      });
+    });
+
+    setCategory("health");
+    window.addEventListener("resize", function () {
+      var featured = talent.querySelector(".plat-creator-card.is-featured");
+      if (featured) centerCard(featured);
+    });
+  }
 })();

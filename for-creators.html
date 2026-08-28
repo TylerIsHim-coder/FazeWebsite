@@ -9,9 +9,9 @@
       content="Browse brand campaigns, pitch your rate, and get paid through secure escrow. Deals come to you. No cold outreach needed."
     />
     <link rel="icon" type="image/png" href="assets/logo.png" />
-    <link rel="stylesheet" href="platform.css?v=20260730n" />
+    <link rel="stylesheet" href="platform.css?v=20260828ae" />
   </head>
-  <body class="plat plat-page">
+  <body class="plat plat-page plat-creators-page">
     <div class="plat-blob plat-blob--tl" aria-hidden="true"></div>
     <div class="plat-blob plat-blob--tr" aria-hidden="true"></div>
 
@@ -42,120 +42,200 @@
       </div>
     </header>
 
-    <main class="plat-page-main">
-      <section class="plat-inner-hero">
-        <span class="eyebrow">For creators</span>
-        <h1>Get paid to post brands you actually like.</h1>
-        <p class="sub">
-          Browse campaigns, pitch your rate, get paid. Deals come to you.
-        </p>
-        <div class="hero-actions">
-          <a href="download.html" class="plat-btn plat-btn--dark">Join as a Creator</a>
-        </div>
-      </section>
-
-      <!-- ===== Benefits ===== -->
-      <section class="scene-bg scene-bg--mist">
-        <div class="container">
-          <div class="section-head reveal">
-            <h2>The platform that works for you</h2>
-          </div>
-          <div class="grid grid-4">
-            <article class="card card-beam reveal">
-              <span class="card-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
-              </span>
-              <h3>You set your rate</h3>
-              <p>Pitch the price that matches your reach. No lowball offers.</p>
-            </article>
-            <article class="card card-beam reveal">
-              <span class="card-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11l19-9-9 19-2-8-8-2z"/></svg>
-              </span>
-              <h3>Deals come to you</h3>
-              <p>A feed of fresh campaigns in your niche, ready to claim.</p>
-            </article>
-            <article class="card card-beam reveal">
-              <span class="card-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-              </span>
-              <h3>Secure escrow payments</h3>
-              <p>Funds are locked in before you post — so you always get paid.</p>
-            </article>
-            <article class="card card-beam reveal">
-              <span class="card-icon" aria-hidden="true">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><line x1="9" y1="10" x2="15" y2="10"/></svg>
-              </span>
-              <h3>No cold outreach needed</h3>
-              <p>Skip the pitching grind. Browse, apply, and start earning.</p>
-            </article>
+    <main class="fc-main">
+      <section class="fc-hero">
+        <div class="fc-hero-copy">
+          <p class="fc-brand" aria-label="Faze">faze</p>
+          <h1>Get paid to post brands you actually like.</h1>
+          <p class="fc-sub">
+            Browse live campaigns, pitch your rate, and get paid through escrow — no cold DMs.
+          </p>
+          <div class="fc-hero-actions">
+            <a
+              href="https://apps.apple.com/us/app/faze-marketing/id6778672309"
+              class="plat-btn plat-btn--dark plat-btn--lg"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              <svg class="plat-apple" width="15" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+              Join as a Creator
+            </a>
+            <a href="#how" class="fc-link">See how it works</a>
           </div>
         </div>
-      </section>
 
-      <!-- ===== Steps ===== -->
-      <section class="section-surface">
-        <div class="container">
-          <div class="section-head reveal">
-            <h2>From browse to payout</h2>
+        <div class="fc-hero-stage" aria-hidden="true">
+          <div class="fc-phone">
+            <div class="fc-phone-bar">
+              <span></span><span></span><span></span>
+            </div>
+            <p class="fc-phone-label">Campaigns for you</p>
+            <article class="fc-deal">
+              <img src="assets/panel-product.jpg" alt="" width="56" height="56" />
+              <div>
+                <strong>Glow Serum launch</strong>
+                <em>Beauty · UGC reel</em>
+              </div>
+              <span>$420</span>
+            </article>
+            <article class="fc-deal">
+              <img src="assets/creator-thumb-card-2.jpg" alt="" width="56" height="56" />
+              <div>
+                <strong>Protein restock</strong>
+                <em>Health · Story set</em>
+              </div>
+              <span>$310</span>
+            </article>
+            <article class="fc-deal is-live">
+              <img src="assets/creator-thumb-card-7.jpg" alt="" width="56" height="56" />
+              <div>
+                <strong>Matcha club</strong>
+                <em>Food · Paid collab</em>
+              </div>
+              <span>$560</span>
+            </article>
           </div>
-          <div class="steps">
-            <div class="step reveal">
-              <span class="step-num">1</span>
-              <div>
-                <h3>Browse brand campaigns in your niche</h3>
-                <p>Filter by category and find brands your audience will love.</p>
-              </div>
-            </div>
-            <div class="step reveal">
-              <span class="step-num">2</span>
-              <div>
-                <h3>Pitch your rate</h3>
-                <p>Tell the brand your price and your idea in one tap.</p>
-              </div>
-            </div>
-            <div class="step reveal">
-              <span class="step-num">3</span>
-              <div>
-                <h3>Complete the deal</h3>
-                <p>Post your content and submit it for approval.</p>
-              </div>
-            </div>
-            <div class="step reveal">
-              <span class="step-num">4</span>
-              <div>
-                <h3>Get paid instantly</h3>
-                <p>Escrow releases the moment the deal is confirmed.</p>
-              </div>
+
+          <div class="fc-float fc-float--pay">
+            <span>Paid today</span>
+            <strong>$1,290</strong>
+          </div>
+
+          <div class="fc-float fc-float--rate">
+            <img src="assets/creator-thumb-card-1.jpg" alt="" width="36" height="36" />
+            <div>
+              <strong>Your rate</strong>
+              <em>$350 / post</em>
             </div>
           </div>
         </div>
       </section>
 
-      <!-- ===== CTA ===== -->
-      <section class="cta-band">
-        <div class="container reveal">
+      <section class="fc-proof" aria-label="Why creators choose Faze">
+        <div class="fc-proof-item">
+          <strong>You set the rate</strong>
+          <span>Pitch what you’re worth — brands accept or pass</span>
+        </div>
+        <div class="fc-proof-item">
+          <strong>Escrow before you post</strong>
+          <span>Funds lock in first so payouts aren’t a maybe</span>
+        </div>
+        <div class="fc-proof-item">
+          <strong>Deals in your niche</strong>
+          <span>A live feed instead of cold outreach</span>
+        </div>
+      </section>
+
+      <section class="fc-value">
+        <div class="fc-value-copy reveal">
+          <h2>Built for creators who want clean deals</h2>
+          <p>
+            Faze is a free marketplace. Browse campaigns, apply with your rate, create, and get paid when the brand approves — without chasing invoices.
+          </p>
+          <ul class="fc-checklist">
+            <li>
+              <span aria-hidden="true">✓</span>
+              <div>
+                <strong>No platform fees on your payout</strong>
+                <em>What you negotiate is what you earn.</em>
+              </div>
+            </li>
+            <li>
+              <span aria-hidden="true">✓</span>
+              <div>
+                <strong>Briefs that are ready to shoot</strong>
+                <em>Clear asks, formats, and timelines up front.</em>
+              </div>
+            </li>
+            <li>
+              <span aria-hidden="true">✓</span>
+              <div>
+                <strong>In-app messaging</strong>
+                <em>Align on creative without leaving the deal.</em>
+              </div>
+            </li>
+          </ul>
+        </div>
+
+        <div class="fc-value-visual reveal" aria-hidden="true">
+          <img class="fc-value-main" src="assets/creator-card-7.jpg" alt="" width="480" height="720" />
+          <div class="fc-value-chip">
+            <strong>4.9</strong>
+            <span>avg creator rating</span>
+          </div>
+          <div class="fc-value-bars">
+            <p><strong>200%</strong> boost in creator earnings</p>
+            <div class="fc-bars" aria-hidden="true">
+              <i style="--h:42%"></i>
+              <i style="--h:58%"></i>
+              <i style="--h:50%"></i>
+              <i style="--h:74%"></i>
+              <i style="--h:68%"></i>
+              <i style="--h:92%"></i>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="fc-how" id="how">
+        <div class="fc-how-head reveal">
+          <h2>From browse to payout</h2>
+          <p>Four steps. No agency middleman. No waiting on “we’ll get back to you.”</p>
+        </div>
+
+        <ol class="fc-flow">
+          <li class="reveal">
+            <span class="fc-flow-num">01</span>
+            <h3>Browse</h3>
+            <p>Open campaigns filtered to your niche and format.</p>
+          </li>
+          <li class="reveal">
+            <span class="fc-flow-num">02</span>
+            <h3>Pitch</h3>
+            <p>Send your rate and angle in one tap.</p>
+          </li>
+          <li class="reveal">
+            <span class="fc-flow-num">03</span>
+            <h3>Create</h3>
+            <p>Shoot the brief and submit for approval.</p>
+          </li>
+          <li class="reveal">
+            <span class="fc-flow-num">04</span>
+            <h3>Get paid</h3>
+            <p>Escrow releases as soon as the deal closes.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="fc-cta">
+        <div class="fc-cta-inner reveal">
           <h2>Turn your audience into income.</h2>
-          <div class="hero-actions">
-            <a href="download.html" class="plat-btn plat-btn--dark">Join as a Creator</a>
-          </div>
+          <p>Join free. Start pitching today.</p>
+          <a
+            href="https://apps.apple.com/us/app/faze-marketing/id6778672309"
+            class="plat-btn plat-btn--dark plat-btn--lg"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <svg class="plat-apple" width="15" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            Join as a Creator
+          </a>
         </div>
       </section>
     </main>
 
-    <!-- ===== Footer ===== -->
-    <footer class="footer">
-      <div class="container footer-inner">
-        <a href="index.html" class="logo"><img src="assets/logo.png" alt="Faze logo" class="logo-mark" width="32" height="32" /><span>Faze</span></a>
-        <ul class="footer-links">
-          <li><a href="#">Privacy Policy</a></li>
-          <li><a href="#">Terms of Use</a></li>
-          <li><a href="mailto:fazeappmarketing@gmail.com">Contact Us</a></li>
-        </ul>
-        <p class="footer-copy">© 2026 Faze. All rights reserved.</p>
-      </div>
+    <footer class="plat-foot">
+      <nav class="plat-foot-links" aria-label="Footer">
+        <a href="mailto:fazeappmarketing@gmail.com">Contact</a>
+        <a href="about.html">How It Works</a>
+        <a href="for-developers.html">For Brands</a>
+        <a href="for-creators.html">For Creators</a>
+        <a href="#">Privacy</a>
+        <a href="#">Terms</a>
+      </nav>
+      <p class="plat-foot-copy">© 2026 Faze. All rights reserved.</p>
     </footer>
 
-    <script src="script.js?v=20260730k" defer></script>
+    <script src="script.js?v=20260828aa" defer></script>
   </body>
 </html>
