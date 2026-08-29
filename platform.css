@@ -1129,6 +1129,37 @@ a {
   box-shadow: 0 8px 18px rgba(46, 196, 182, 0.22), 0 6px 14px rgba(255, 107, 107, 0.18);
   position: relative;
   top: -0.08em;
+  cursor: default;
+  transform-origin: center;
+}
+
+.plat-why-pill:hover {
+  animation: plat-why-pill-shake 0.45s ease-in-out;
+}
+
+@keyframes plat-why-pill-shake {
+  0%,
+  100% {
+    transform: translateX(0) rotate(0deg);
+  }
+  20% {
+    transform: translateX(-4px) rotate(-6deg);
+  }
+  40% {
+    transform: translateX(4px) rotate(6deg);
+  }
+  60% {
+    transform: translateX(-3px) rotate(-4deg);
+  }
+  80% {
+    transform: translateX(3px) rotate(4deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .plat-why-pill:hover {
+    animation: none;
+  }
 }
 
 .plat-why-head p {
