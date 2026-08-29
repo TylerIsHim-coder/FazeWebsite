@@ -303,4 +303,18 @@
       if (featured) centerCard(featured);
     });
   }
+
+  /* ---------- FAQ accordion (one open at a time) ---------- */
+  var faqList = document.querySelector(".plat-faq-list");
+  if (faqList) {
+    var faqItems = faqList.querySelectorAll(".plat-faq-item");
+    faqItems.forEach(function (item) {
+      item.addEventListener("toggle", function () {
+        if (!item.open) return;
+        faqItems.forEach(function (other) {
+          if (other !== item) other.open = false;
+        });
+      });
+    });
+  }
 })();
