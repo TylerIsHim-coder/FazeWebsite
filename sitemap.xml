@@ -32,6 +32,14 @@
     <priority>0.8</priority>
   </url>
 
+  <!-- Recipes index -->
+  <url>
+    <loc>https://fazeapp.org/recipes/</loc>
+    <lastmod>2026-08-29</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
   <!-- Blog index -->
   <url>
     <loc>https://fazeapp.org/blog/</loc>
