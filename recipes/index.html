@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Recipes — Faze</title>
+    <meta name="description" content="Browse the Faze recipe collection, with ideas for quick meals, breakfast, and more." />
+    <link rel="canonical" href="https://fazeapp.org/recipes/" />
+    <link rel="icon" type="image/png" href="../assets/logo.png" />
+    <link rel="stylesheet" href="../platform.css?v=20260828mainblog" />
+    <link rel="stylesheet" href="recipes.css" />
+    <script src="recipes.js" defer></script>
+  </head>
+  <body class="plat plat-page recipes-page">
+    <div class="plat-blob plat-blob--tl" aria-hidden="true"></div>
+    <div class="plat-blob plat-blob--tr" aria-hidden="true"></div>
+
+    <header class="plat-nav">
+      <a href="../index.html" class="plat-logo">
+        <img src="../assets/logo.png" alt="" width="28" height="28" />
+        faze
+      </a>
+      <nav class="plat-nav-links nav-links" id="nav-links" aria-label="Primary">
+        <a href="../for-developers.html">For Brands</a>
+        <a href="../for-creators.html">For Creators</a>
+        <a href="../about.html">How It Works</a>
+        <a href="../blog/index.html">Blog</a>
+        <a href="index.html" class="is-active" aria-current="page">Recipes</a>
+        <a href="../download.html">Download</a>
+        <div class="plat-nav-mobile-cta">
+          <a href="https://apps.apple.com/us/app/faze-marketing/id6778672309" class="plat-btn plat-btn--dark" target="_blank" rel="noopener noreferrer">Get the App</a>
+        </div>
+      </nav>
+      <div class="plat-nav-actions">
+        <a href="../download.html" class="plat-link">Login</a>
+        <a href="https://apps.apple.com/us/app/faze-marketing/id6778672309" class="plat-btn plat-btn--dark" target="_blank" rel="noopener noreferrer">Get the App</a>
+        <button class="plat-burger hamburger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main class="recipes-main">
+      <section class="recipes-intro" aria-labelledby="recipes-title">
+        <p class="recipes-eyebrow">A little inspiration for the table</p>
+        <h1 id="recipes-title">Recipes worth<br /><span>sharing.</span></h1>
+        <p class="recipes-lede">Find something fresh to make, from easy weekday favorites to slower weekend comforts.</p>
+      </section>
+
+      <section class="recipes-library" aria-labelledby="collection-title">
+        <div class="recipes-library-head">
+          <div>
+            <p class="recipes-eyebrow">The collection</p>
+            <h2 id="collection-title">A good place to start.</h2>
+          </div>
+          <p class="recipes-count" id="recipe-count" aria-live="polite"></p>
+        </div>
+
+        <form class="recipes-controls" role="search" onsubmit="return false">
+          <div class="recipes-search-wrap">
+            <label for="recipe-search">Search recipes</label>
+            <input id="recipe-search" type="search" placeholder="Try a dish or ingredient" autocomplete="off" />
+          </div>
+          <div class="recipes-category-wrap">
+            <label for="recipe-category">Category</label>
+            <select id="recipe-category">
+              <option value="all">All recipes</option>
+            </select>
+          </div>
+        </form>
+
+        <div class="recipes-grid" id="recipe-grid" aria-live="polite"></div>
+        <p class="recipes-empty" id="recipes-empty" role="status" aria-live="polite" hidden>No recipes match that search yet. Try another dish or choose “All recipes”.</p>
+      </section>
+    </main>
+
+    <footer class="plat-foot">
+      <nav class="plat-foot-links" aria-label="Footer">
+        <a href="mailto:fazeappmarketing@gmail.com">Contact</a>
+        <a href="../about.html">How It Works</a>
+        <a href="../blog/index.html">Blog</a>
+        <a href="index.html" aria-current="page">Recipes</a>
+        <a href="../for-developers.html">For Brands</a>
+        <a href="../for-creators.html">For Creators</a>
+      </nav>
+      <p class="plat-foot-copy">© 2026 Faze. All rights reserved.</p>
+    </footer>
+
+    <script src="../script.js?v=20260828af" defer></script>
+  </body>
+</html>
